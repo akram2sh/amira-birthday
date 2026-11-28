@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#7c3aed">
+  <title>عيد ميلاد سعيد يا أميرة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/@rive-app/canvas@latest"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <div class="birthday-video-overlay" id="birthdayVideoOverlay" aria-hidden="true">
+    <button class="video-close" id="videoClose" type="button" aria-label="إغلاق الفيديو">×</button>
+    <button class="video-sound" id="videoSound" type="button" aria-label="تشغيل صوت الفيديو">
+      تشغيل الصوت
+    </button>
+    <video id="birthdayVideo" controls playsinline webkit-playsinline preload="none">
+      <source src="./video/birthday.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <section class="gift-screen" id="giftScreen" aria-label="مفاجأة أميرة">
+    <span class="gift-stars" aria-hidden="true">✦　·　♡　·　✦</span>
+    <button class="gift-box" id="giftBox" type="button" aria-label="افتحي صندوق المفاجأة">
+      <span class="gift-shadow"></span>
+      <span class="gift-lid"><i></i></span>
+      <span class="gift-ribbon vertical"></span>
+      <span class="gift-ribbon horizontal"></span>
+      <span class="gift-bow bow-left"></span>
+      <span class="gift-bow bow-right"></span>
+      <span class="gift-knot"></span>
+      <span class="gift-tail tail-left"></span>
+      <span class="gift-tail tail-right"></span>
+      <span class="gift-body"></span>
+    </button>
+  </section>
+
+  <main class="birthday-card">
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+
+    <section class="hero">
+      <div class="balloons" aria-hidden="true">
+        <span class="balloon balloon-purple"></span>
+        <span class="balloon balloon-pink"></span>
+        <span class="balloon balloon-gold"></span>
+      </div>
+
+      <header class="hero-heading">
+        <div class="date-pill"><span>اليوم هو يومكِ</span><i>28</i></div>
+        <p class="eyebrow">كل عام وأنتِ أجمل</p>
+        <h1>
+          <span class="small-title">عيد ميلاد سعيد</span>
+          <span class="name">أميرة</span>
+        </h1>
+      </header>
+
+      <div class="cake-area">
+        <div class="cake-rive" id="cakeRive" aria-label="كعكة عيد ميلاد تفاعلية">
+          <canvas id="cakeCanvas"></canvas>
+        </div>
+      </div>
+
+      <div class="hero-copy">
+        <p class="wish">
+          أتمنى لكِ عامًا مليئًا بالفرح والضحك<br>
+          وأحلامًا تتحقق واحدةً تلو الأخرى ✨
+        </p>
+
+        <button class="wish-button" id="wishButton" type="button" disabled>
+          <span>اطفئي الشموع وتمني أمنية</span>
+          <span class="sparkle">✦</span>
+        </button>
+
+        <p class="cake-instruction" id="cakeInstruction" aria-live="polite">
+          اسحبي المشعل إلى الشمعة لتشعلها أولًا
+        </p>
+
+      </div>
+    </section>
+
+    <div class="hearts" id="hearts" aria-hidden="true"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
